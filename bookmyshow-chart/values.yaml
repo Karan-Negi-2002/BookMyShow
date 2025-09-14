@@ -8,10 +8,10 @@ image:
 imagePullSecrets: []
 nameOverride: ""
 fullnameOverride: ""
-namespace: karan
+namespace: somyadeep
 
 service:
-  type: NodePort
+  type: LoadBalancer
   port: 80
   targetPort: 80
   annotations: {}
